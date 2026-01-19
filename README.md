@@ -1,0 +1,2 @@
+# SessionWiseMacOS
+SessionWise macOS App
